@@ -1,9 +1,9 @@
 class Transcript < Formula
   desc "Manage Transcript recordings, tags, sharing, and meeting detection"
   homepage "https://github.com/diegomarvid/transcript-app"
-  url "https://updates.transcriptprivate.com/transcript-cli-1.16.0-arm64.tar.gz"
-  version "1.16.0"
-  sha256 "f391c85c2c7b15204c75d13957f628edeeed96189c054e4e864e3eba5bdce0de"
+  url "https://updates.transcriptprivate.com/transcript-cli-1.17.0-arm64.tar.gz"
+  version "1.17.0"
+  sha256 "1030ce242b187e0fbcc2fe4846dbe7af6539520efe9ca6b1ddc0f87c46d016c2"
 
   depends_on arch: :arm64
   depends_on macos: :sonoma
