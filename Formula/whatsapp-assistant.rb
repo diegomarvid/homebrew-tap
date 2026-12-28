@@ -1,8 +1,8 @@
 class WhatsappAssistant < Formula
   desc "Local WhatsApp recent-context bridge and CLI"
   homepage "https://github.com/diegomarvid/whatsapp-assistant"
-  url "https://github.com/diegomarvid/whatsapp-assistant/archive/refs/tags/v0.13.4.tar.gz"
-  sha256 "9104b53c88670123de1b4b91a86f266111efd11c44e025845d830338d5294e67"
+  url "https://github.com/diegomarvid/whatsapp-assistant/archive/refs/tags/v0.15.0.tar.gz"
+  sha256 "b471c0fca344fcd8225b76a8b765bc9e452a93443fb4ae9c600fec4a2bc87dd2"
   license "MIT"
 
   depends_on "node@24"
